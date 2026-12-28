@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+networkx
+pytest
+httpx[socks]
+python-multipart
+pillow
+apscheduler>=3.10,<4
+scipy
+qrcode>=8,<9
